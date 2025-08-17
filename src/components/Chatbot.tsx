@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Send, Moon, Sun } from "lucide-react";
 
-const API_KEY = "AIzaSyCMf4crSdsr9z8rw6AMhIEtNhkzPp8kf4I"; // Replace with your actual API key
+const API_KEY = import.meta.env.VITE_API_KEY;
 const API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent";
 
 interface Message {
